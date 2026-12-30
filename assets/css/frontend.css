@@ -1,0 +1,34 @@
+.qwp-fsp{--qwp-fsp-color:#14b8a6;--qwp-fsp-track:#e5e7eb;--qwp-fsp-text:#1f2937;--qwp-fsp-height:8px;--qwp-fsp-radius:12px;color:var(--qwp-fsp-text);margin-block:1rem;font-size:.9375rem;line-height:1.5;min-width:0;text-align:start}
+.qwp-fsp[hidden]{display:none}
+.qwp-fsp .qwp-fsp__item+.qwp-fsp__item{margin-block-start:1rem}
+.qwp-fsp .qwp-fsp__label{font-weight:600;margin:0 0 .25rem}
+.qwp-fsp .qwp-fsp__message{display:flex;align-items:flex-start;gap:.5rem;margin:0 0 .625rem;overflow-wrap:anywhere}
+.qwp-fsp .qwp-fsp__icon{width:1.25rem;height:1.25rem;flex:0 0 1.25rem;margin-block-start:.125rem}
+.qwp-fsp .qwp-fsp__track{height:var(--qwp-fsp-height);border-radius:var(--qwp-fsp-radius);background:var(--qwp-fsp-track);overflow:hidden}
+.qwp-fsp .qwp-fsp__fill{display:block;height:100%;border-radius:inherit;background:var(--qwp-fsp-color);transition:width .25s ease}
+.qwp-fsp [data-state="available"] .qwp-fsp__message,.qwp-fsp [data-state="selected"] .qwp-fsp__message{font-weight:600}
+@media(prefers-reduced-motion:reduce){.qwp-fsp .qwp-fsp__fill{transition:none}}
+@media(forced-colors:active){.qwp-fsp .qwp-fsp__track{border:1px solid CanvasText}.qwp-fsp .qwp-fsp__fill{background:Highlight}}
+
+/* Scoped to the indicator so a theme can host multiple styles. */
+.qwp-fsp .qwp-fsp__message { color: inherit; font-size: inherit; line-height: inherit; }
+.qwp-fsp .qwp-fsp__message:last-child { margin-bottom: 0; }
+.qwp-fsp .qwp-fsp__message span { min-width: 0; }
+.qwp-fsp[data-preset="minimal"] .qwp-fsp__item { display: flex; flex-direction: column; gap: .55rem; }
+.qwp-fsp[data-preset="minimal"] .qwp-fsp__track { order: -1; }
+.qwp-fsp[data-preset="minimal"] .qwp-fsp__message { margin: 0; font-size: .9em; }
+.qwp-fsp[data-preset="gradient"] .qwp-fsp__fill { background-image: linear-gradient(105deg, var(--qwp-fsp-color), #db58b7); }
+.qwp-fsp[data-preset="gradient"] .qwp-fsp__item,
+.qwp-fsp[data-preset="midnight"] .qwp-fsp__item { padding: 1em; border-radius: 12px; }
+.qwp-fsp[data-preset="gradient"] .qwp-fsp__item { background: #f7f5ff; border: 1px solid #e8e2fa; }
+.qwp-fsp[data-preset="steps"] .qwp-fsp__track {
+	-webkit-mask-image: repeating-linear-gradient(to right, #000 0 calc(10% - 3px), transparent calc(10% - 3px) 10%);
+	mask-image: repeating-linear-gradient(to right, #000 0 calc(10% - 3px), transparent calc(10% - 3px) 10%);
+}
+.qwp-fsp[data-preset="steps"] .qwp-fsp__fill { border-radius: 0; }
+.qwp-fsp[data-preset="stripe"] .qwp-fsp__fill { background-image: repeating-linear-gradient(120deg, transparent 0 6px, #ffffff45 6px 11px); }
+.qwp-fsp[data-preset="midnight"] .qwp-fsp__item { background: #121c30; }
+.qwp-fsp[data-preset="midnight"] .qwp-fsp__icon { color: var(--qwp-fsp-color); }
+@media (forced-colors: active) {
+	.qwp-fsp[data-preset] .qwp-fsp__fill { background: Highlight; forced-color-adjust: none; }
+}

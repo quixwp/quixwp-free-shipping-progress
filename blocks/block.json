@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "quixwp/free-shipping-progress",
+  "version": "1.0.0",
+  "title": "Free Shipping Progress",
+  "category": "woocommerce",
+  "icon": "car",
+  "description": "Progress toward WooCommerce’s configured free shipping rules.",
+  "textdomain": "quixwp-free-shipping-progress",
+  "supports": { "html": false, "align": ["wide", "full"], "spacing": { "margin": true, "padding": true } },
+  "editorScript": "qwp-fsp-editor",
+  "style": "qwp-fsp"
+}

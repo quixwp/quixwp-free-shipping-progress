@@ -1,0 +1,29 @@
+name: Plugin checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check PHP and JavaScript syntax
+        run: |
+          find . -name '*.php' -print0 | xargs -0 -n1 php -l
+          for file in assets/js/src/*.js; do node --input-type=module --check < "$file"; done
+          for file in assets/js/dist/*.js; do node --check "$file"; done
+      - name: Check generated scripts
+        run: |
+          node tools/build.mjs
+          git diff --exit-code -- assets/js/dist
+      - name: Test rules, progress, designs and cart updates
+        run: |
+          php tests/rules.php
+          php tests/progress.php
+          php tests/design.php
+          node tests/frontend.test.mjs

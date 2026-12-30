@@ -1,0 +1,142 @@
+#qwp-fsp-settings {
+	max-width: 960px;
+	margin-top: 20px;
+	color: #121826;
+}
+#qwp-fsp-settings .qwp-fsp-header,
+#qwp-fsp-settings section {
+	background: white;
+	border: 1px solid #dfe3e8;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 16px;
+}
+#qwp-fsp-settings .qwp-fsp-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-size: 18px;
+	line-height: 1.4;
+}
+#qwp-fsp-settings small {
+	background: #f0f3f5;
+	border-radius: 12px;
+	padding: 3px 9px;
+	color: #515967;
+	font-size: 12px;
+}
+#qwp-fsp-settings h2 {
+	margin: 0 0 12px;
+	padding: 0 0 12px;
+	border-bottom: 1px solid #edf0f3;
+}
+#qwp-fsp-settings p:last-child { margin-bottom: 0; }
+#qwp-fsp-settings .large-text { width: 100%; }
+#qwp-fsp-settings input[type=color] { width: 60px; padding: 2px; }
+#qwp-fsp-settings input[type=number] { width: 90px; }
+#qwp-fsp-settings .qwp-fsp-switch input {
+	width: 38px;
+	height: 22px;
+	border: none;
+	background: #687281;
+	border-radius: 14px;
+	box-shadow: none;
+}
+#qwp-fsp-settings .qwp-fsp-switch input:checked { background: #087f72; }
+#qwp-fsp-settings .qwp-fsp-switch input:focus-visible { outline: 2px solid #2271b1; outline-offset: 3px; }
+#qwp-fsp-settings .qwp-fsp-switch input::before {
+	content: "";
+	display: block;
+	float: none;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	margin: 3px;
+	background: white;
+}
+#qwp-fsp-settings .qwp-fsp-switch input:checked::before { margin-inline-start: 19px; }
+
+#qwp-fsp-settings { --accent: #087f72; }
+#qwp-fsp-settings .qwp-fsp-presets {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(126px, 100%), 1fr));
+	gap: 10px;
+	margin-block: 18px 12px;
+}
+#qwp-fsp-settings .qwp-fsp-presets label {
+	padding: 6px 6px 12px;
+	border: 1px solid #dfe3e8;
+	border-radius: 8px;
+	font-weight: 500;
+	cursor: pointer;
+}
+#qwp-fsp-settings .qwp-fsp-presets label:has(:checked) {
+	border-color: var(--accent);
+	box-shadow: 0 0 0 1px var(--accent);
+	background: #f2fbf9;
+}
+#qwp-fsp-settings .qwp-fsp-presets label:hover { border-color: var(--accent); }
+#qwp-fsp-settings .qwp-fsp-presets input { margin-inline: 5px 3px; }
+#qwp-fsp-settings .qwp-fsp-presets input:checked::before { background: var(--accent); }
+.qwp-fsp-presets .qwp-fsp {
+	display: flex;
+	align-items: center;
+	background: #f5f7fa;
+	height: 52px;
+	margin: 0 0 10px;
+	padding-inline: 10px;
+	border-radius: 5px;
+}
+.qwp-fsp-presets .qwp-fsp__track { width: 100%; }
+.qwp-fsp-presets [data-preset="midnight"] { background: #121c30; }
+.qwp-fsp-presets [data-preset="gradient"] { background: #f7f5ff; }
+.qwp-fsp-demo { background: #f6f8fa; border-radius: 8px; padding: 18px; margin-top: 20px; }
+.qwp-fsp-toolbar, .qwp-fsp-simulation { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.qwp-fsp-toolbar { justify-content: space-between; }
+#qwp-fsp-settings h3 { margin: 0; font-size: 14px; }
+.qwp-fsp-sizes { display: flex; padding: 3px; background: #e6eaef; border-radius: 6px; }
+.qwp-fsp-sizes button {
+	padding: 5px 12px;
+	border: none;
+	border-radius: 4px;
+	color: #505968;
+	font: inherit;
+	cursor: pointer;
+	background: none;
+}
+.qwp-fsp-sizes button[aria-pressed=true] { color: #121826; background: white; box-shadow: 0 1px 3px #16213225; }
+#qwp-fsp-preview {
+	max-width: 100%;
+	margin: 16px auto;
+	padding: 18px;
+	box-sizing: border-box;
+	background: white;
+	border: 1px solid #dfe3e8;
+	border-radius: 8px;
+}
+#qwp-fsp-preview[data-size="mobile"] { max-width: 340px; }
+#qwp-fsp-preview .qwp-fsp { margin: 0; font-size: 15px; }
+#qwp-fsp-preview .qwp-fsp__message { margin-top: 0; color: inherit; }
+#qwp-fsp-sample { flex: 1; min-width: 70px; accent-color: var(--accent); }
+#qwp-fsp-sample-output { font-variant-numeric: tabular-nums; min-width: 62px; font-weight: 600; }
+#qwp-fsp-settings .description { font-size: 13px; font-style: normal; color: #566171; line-height: 1.55; }
+.qwp-fsp-columns { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 16px; }
+#qwp-fsp-settings .qwp-fsp-columns .form-table th { width: auto; vertical-align: middle; }
+#qwp-fsp-settings .qwp-fsp-columns .form-table :is(td, th) { padding: 9px 0; }
+#qwp-fsp-settings .qwp-fsp-columns section:first-child td { width: 95px; }
+#qwp-fsp-settings .qwp-fsp-columns section:last-child :is(th,td) { display: block; width: auto; padding: 4px 0; }
+#qwp-fsp-settings .qwp-fsp-columns textarea { width: 100%; min-height: 60px; line-height: 1.45; resize: vertical; }
+.qwp-fsp-scroll { overflow-x: auto; }
+#qwp-fsp-settings .qwp-fsp-zones { width: 100%; text-align: start; border-collapse: collapse; }
+.qwp-fsp-zones :is(th,td) { text-align: start; padding: 12px; border-bottom: 1px solid #edf0f3; }
+.qwp-fsp-zones thead { background: #f6f8fa; }
+.qwp-fsp-zones :is(th,td) > span:not(.amount) { display: block; color: #566171; font-size: 12px; }
+.qwp-fsp-status { display: inline-block; font-size: 12px; border-radius: 20px; padding: 3px 10px; background: #eef1f5; color: #465364; }
+.qwp-fsp-status[data-tone=ready] { color: #076451; background: #d7f6ec; }
+.qwp-fsp-status[data-tone=warning] { color: #85500a; background: #fff1d2; }
+@media (max-width: 1000px) {
+	.qwp-fsp-columns { display: block; }
+	#qwp-fsp-settings section, #qwp-fsp-settings .qwp-fsp-header { padding: 14px; }
+	#qwp-fsp-settings .qwp-fsp-header { font-size: 15px; }
+	.qwp-fsp-demo { padding: 12px; }
+}

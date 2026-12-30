@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "quixwp/free-shipping-progress-cart",
+  "version": "1.0.0",
+  "title": "Free Shipping Progress (Cart area)",
+  "category": "woocommerce",
+  "icon": "car",
+  "description": "Progress toward WooCommerce\u2019s configured free shipping rules.",
+  "textdomain": "quixwp-free-shipping-progress",
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "editorScript": "qwp-fsp-editor",
+  "style": "qwp-fsp",
+  "parent": [
+    "woocommerce/cart-totals-block",
+    "woocommerce/checkout-totals-block",
+    "woocommerce/filled-mini-cart-contents-block",
+    "woocommerce/mini-cart-footer-block"
+  ]
+}
